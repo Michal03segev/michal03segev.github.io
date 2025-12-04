@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>S.M.L. ARIA LIM LTD</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+    body { margin:0; font-family: 'Montserrat', sans-serif; color:white; background:#0c0c0c; }
+    h2 { font-size: 36px; margin-bottom:20px; text-transform: uppercase; letter-spacing:2px; }
+    section { padding:120px 12%; position:relative; }
+    .btn {
+        display:inline-block; padding:14px 32px; background:#ff006e;
+        color:white; text-decoration:none; letter-spacing:1px;
+        font-weight:700; border-radius:4px; transition:0.3s;
+    }
+    .btn:hover { background:#d9005f; }
+
+    /* HERO */
+    #hero {
+        height:100vh;
+        background: url('https://images.unsplash.com/photo-1513530534585-c7b1394c6d51?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1600')
+            center/cover no-repeat;
+        display:flex; justify-content:center; align-items:center; text-align:center;
+    }
+    #hero::after {
+        content:"";
+        position:absolute; inset:0;
+        background:rgba(0,0,0,0.63);
+    }
+    #hero .content { position:relative; z-index:2; max-width:900px; }
+
+    /* GRID blocks */
+    .services-grid, .advantages-grid, .process-grid {
+        display:grid; gap:40px;
+    }
+    .services-grid { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+    .advantages-grid { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+    .process-grid { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+
+    /* CONTACTS */
+    #contacts {
+        background:#111;
+        height:100vh;
+        display:flex;
+        align-items:center;
+        justify-content:space-between;
+        gap:60px;
+    }
+    .contact-text { width:50%; }
+    .contact-form { width:40%; background:#0f0f0f; padding:40px; border-radius:8px; }
+    .contact-form input, .contact-form textarea {
+        width:100%; padding:12px; margin-bottom:14px;
+        background:#1b1b1b; border:1px solid #333; color:white; border-radius:4px;
+    }
+    footer {
+        padding:40px 12%; text-align:center; background:#050505;
+        border-top:1px solid #222; color:#888; font-size:14px;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section id="hero">
+    <div class="content">
+        <h1 style="font-size:54px; text-transform:uppercase; letter-spacing:3px;">
+            S.M.L. ARIA LIM LTD
+        </h1>
+        <p style="font-size:20px; line-height:1.6; max-width:700px; margin:0 auto 40px;">
+            We merge technical precision, data-driven methodology, and operational clarity to help companies
+            modernize their IT infrastructure, strengthen decision-making, and build scalable digital ecosystems.
+            Our consulting is focused on measurable outcomes, not abstract theory.
+        </p>
+        <a href="#contacts" class="btn">Contacts</a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>Who We Are</h2>
+    <p style="max-width:900px; line-height:1.7; font-size:18px;">
+        S.M.L. ARIA LIM LTD is a consulting partner specializing in translating complex technical
+        challenges into structured, actionable solutions. We help organizations build resilient IT
+        environments, streamline workflows, and improve operational governance. Our approach combines
+        analytical depth, modern engineering principles, and a strong focus on long-term sustainability.
+        We collaborate closely with clients to diagnose inefficiencies, implement tailored configurations,
+        and guide digital transformations with transparency and precision.
+    </p>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+    <h2>What We Deliver</h2>
+    <div class="services-grid">
+
+        <div>
+            <h3>TECHNICAL CONSULTING</h3>
+            <p>
+                We evaluate system architectures, identify vulnerabilities, and develop modernization
+                strategies that reduce operational risk. Our team ensures your infrastructure supports
+                future scalability without unnecessary complexity.
+            </p>
+        </div>
+
+        <div>
+            <h3>IT SUPPORT & OPERATIONS</h3>
+            <p>
+                From system maintenance to troubleshooting and IT workflow optimization, we sustain the
+                technological backbone of your organization. Our focus is stability, responsiveness,
+                and smart resource utilization.
+            </p>
+        </div>
+
+        <div>
+            <h3>MANAGEMENT CONSULTING</h3>
+            <p>
+                We help companies refine internal processes, establish clear performance metrics,
+                and design management structures that support smarter decision-making and
+                continuous operational improvement.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ADVANTAGES -->
+<section id="advantages">
+    <h2>Why Companies Choose Us</h2>
+
+    <div class="advantages-grid">
+
+        <div>
+            <h3>Outcome-Driven Approach</h3>
+            <p>
+                Every recommendation is tied to measurable operational results. We focus on efficiency,
+                cost optimization, and technological resilience—not abstract theory or generic solutions.
+            </p>
+        </div>
+
+        <div>
+            <h3>Deep Technical Expertise</h3>
+            <p>
+                Our team combines engineering knowledge with strategic thinking to diagnose
+                root-cause problems and implement effective, future-proof improvements.
+            </p>
+        </div>
+
+        <div>
+            <h3>Transparent Collaboration</h3>
+            <p>
+                We maintain complete clarity at every stage of the project, ensuring that clients
+                understand both the reasoning behind decisions and their long-term impact.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+    <h2>How We Work</h2>
+
+    <div class="process-grid">
+
+        <div>
+            <h3>1. Analysis & Diagnosis</h3>
+            <p>
+                We conduct an in-depth assessment of current systems, processes, and infrastructure
+                to identify hidden gaps and inefficiencies.
+            </p>
+        </div>
+
+        <div>
+            <h3>2. Strategy & Design</h3>
+            <p>
+                Based on the analysis, we create a clear blueprint with technical recommendations,
+                architecture adjustments, and operational improvements.
+            </p>
+        </div>
+
+        <div>
+            <h3>3. Implementation & Guidance</h3>
+            <p>
+                We support the execution of the strategy, assist teams, and ensure that new solutions
+                are implemented correctly and sustainably.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACTS -->
+<section id="contacts">
+    <div class="contact-text">
+        <h2>Get in Touch</h2>
+        <p style="font-size:18px; line-height:1.7; max-width:600px;">
+            If you would like to discuss your project or need support,
+            feel free to reach us by email. We respond quickly and provide
+            clear guidance tailored to your situation. Let’s build a more
+            efficient and future-ready environment together.
+        </p><br>
+
+        <p><strong>Email:</strong> info@smlarialim.pro</p>
+        <p><strong>Address:</strong> Eagle Star House, Flat 502, 35 Theklas Lysioti, Limassol, 3030</p>
+    </div>
+
+    <div class="contact-form">
+        <form>
+            <input type="text" placeholder="Your Name">
+            <input type="email" placeholder="Your Email">
+            <textarea rows="4" placeholder="Your Message"></textarea>
+            <button class="btn" type="submit" style="width:100%;">Send Message</button>
+        </form>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    © 2025 S.M.L. ARIA LIM LTD — Technical Consulting & IT Strategy
+</footer>
+
+</body>
+</html>
